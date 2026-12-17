@@ -1,1 +1,0 @@
-import{t as e}from"./SlidesDemo-D2FzSQbO.js";import{G as t,Q as n,at as r}from"./dist-Bj8kQJRa.js";var i=n({__name:`SlidesLiteDemo`,setup(n){return(n,i)=>(r(),t(e,{lite:``}))}});export{i as default};
